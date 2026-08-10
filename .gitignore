@@ -1,0 +1,8 @@
+# Build and binary folders
+bin/
+obj/
+.vs/
+
+# Local configuration & environment files
+appsettings.Development.json
+*.user
